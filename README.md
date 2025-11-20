@@ -1,11 +1,5 @@
-# DIME_repo — Project overview
-
-This directory contains a compact copy of data and code used for the DIME/SpatialGlue multimodal spatial transcriptomics project. The layout is intentionally small and organized for reproducible analyses and example workflows.
-
 Contents
 --------
-
-
 
 - `model/` — Python modules implementing preprocessing, data wiring and training utilities used by the notebooks and main DIME code. Key files:
   - `__init__.py` — package initialiser.
