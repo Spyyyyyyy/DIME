@@ -10,7 +10,16 @@ Contents
 
 - `scripts/` — Jupyter notebooks and small scripts demonstrating workflows and experiments. Notable notebooks:
   - `HLN_S1rna_S2adt.ipynb` — demo/integration for Human Lymph Node slices.
+  - `HT_S1rna_S2adt.ipynb` — demo/integration for Human Tonsil slices.
+  - `MB_S1rna_S2atac.ipynb` — demo/integration for Mouse Brain slices.
   - `Sim_S1rna_S3adt.ipynb` — simulation demo that reads synthetic RNA and ADT slices, preprocesses, runs the model and visualises results.
+
+- `plot/` — Jupyter notebooks and small scripts for generating plots and visualizing results from different workflows and experiments.
+  - `HLN.ipynb` — plotting and visualization for Human Lymph Node slices.
+  - `HT.ipynb` — plotting and visualization for Human Tonsil slices.
+  - `MB.ipynb` — plotting and visualization for Mouse Brain slices.
+  - `Sim.ipynb` — simulation plotting demo that visualizes results from synthetic RNA and ADT slices.
+
 
 Quick usage notes
 -----------------
