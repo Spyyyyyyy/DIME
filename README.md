@@ -34,4 +34,4 @@ Quick usage notes
 - File naming and results:
   - Notebooks commonly write final h5ad results to the project's `results` directory (e.g. `rna_adata.write_h5ad(result_path + "/Sim_S1rna_S3adt_DIME_S1.h5ad")`). Adjust `result_path` in the notebook if you want outputs in another location.
 
-- Dataset: https://zenodo.org/records/17660964
+- Dataset: [https://zenodo.org/records/17660964](https://zenodo.org/records/21241220)
